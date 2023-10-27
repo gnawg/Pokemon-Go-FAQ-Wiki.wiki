@@ -39,9 +39,10 @@ https://db.pokemongohub.net/
 https://twitter.com/JRESeawolf  
 
 ### Misc
-https://leidwesen.github.io/SearchPhrases/ - magic keywords for sorting your pokemon, friends, pokedex, etc.   
-https://www.serebii.net/pokemongo/ - The sidebar navigation is infamously microscopic, but it's a pretty tidy source of historical information, among other things
-https://pokemongo.fandom.com/wiki/
+https://leidwesen.github.io/SearchPhrases/ - magic keywords for sorting your pokemon, friends, pokedex, etc.  
+https://www.serebii.net/pokemongo/ - The sidebar navigation is infamously microscopic, but it's a pretty tidy source of historical information, among other things  
+https://pokemongo.fandom.com/wiki/  
+https://pokemondb.net/go  
 
 
 ## Events
