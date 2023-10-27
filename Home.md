@@ -23,6 +23,9 @@ https://pvpoke.com/
 https://db.pokemongohub.net/
 JRESeawolf: https://twitter.com/JRESeawolf
 
+### Management
+https://leidwesen.github.io/SearchPhrases/
+
 ## Events
 https://pokemongolive.com/news
 When in doubt, refer back to the official news announcements
@@ -34,12 +37,15 @@ https://gocalendar.info/
 You can add events to your calendar provider of choice, unless you're using Google Calendar which will experience timezone quirks. For the moment, there is an alternative here: https://github.com/othyn/go-calendar/issues/5
 
 ## Research
-You can save encounters from most researches by simply quitting the encounter. The research goes on what is commonly called the "research stack" which caps at 100 encounters. 
+### Research Stack
+You can save pokemon encounter rewards by simply quitting the encounter. The encounter appears as a "CLAIM REWARD" above the other field researches, and does not take up one of your three slots. While you'll only see one reward, it goes on the "research stack" which can hold up to 100 encounters. Your oldest encounter appears first, i.e. FIFO, so it's technically a "research queue". Stacking encounters past 100 will delete the oldest. 
 
-Your oldest encounter will appear first -- FIFO -- so it's technically a "research queue". Stacking additional encounters will delete the oldest. There is no way to know how large your stack is at any given moment -- you'll know you're at your cap when your top encounter is deleted.
+There is no way to know how large your stack is; you'll know you're at your cap when your oldest encounter disappears. A tip: if you get in the habit of throwing a berry on your top encounter, so you can keep track of when it disappears.
 
-While this system has been pretty robust so far, this is not an official feature and there's no guarantees your stack will be preserved. 
-
-You can actually stack all encounters from all researches, but Special Research and Timed Research will prevent you from starting another encounter until you clear your current one.
+While this system has been pretty robust so far, this is not an official feature and there's no guarantees your stack will be preserved. If you have a valuable or rare encounter, it's probably safer to just catch it on the spot.
 
 This can be useful for saving encounters for an advantageous event bonus, or just to have on-demand encounters handy for clearing field researches without relying on wild spawns.
+
+## Pokemon
+### Search Phrases
+https://leidwesen.github.io/SearchPhrases/
