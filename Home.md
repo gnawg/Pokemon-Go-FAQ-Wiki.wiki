@@ -5,7 +5,7 @@ Todo:
 - Describe what should and should not go in this wiki
 
 # scratchpad
-All the info here will probably get moved into pages -- I just gotta figure out how many pages and in what grouping.
+All the info here will probably get moved into pages -- I just gotta figure out how I want to lump and split them.
 
 ## Resources
 ### Events
