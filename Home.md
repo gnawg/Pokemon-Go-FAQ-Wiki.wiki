@@ -10,7 +10,7 @@ All the info here will probably get moved into pages -- I just gotta figure out 
 ## Resources
 The Silph Road's webpage went down in 2023, but members are still active -- the subreddit is their defacto homepage: https://www.reddit.com/r/TheSilphRoad/
 
-Collected info is currently being published on google spreadsheets:
+Collected info is currently being published on google spreadsheets:  
 [Eggs](https://docs.google.com/spreadsheets/d/e/2PACX-1vQk4n_p-dDpBNQyZfMPLsxMbBy68w8JepV7hKdT1T1hXS8TYM7-BmTeC3WGZXm3Q1PVZYlGXybRl99b/pubhtml?gid=1668671433)
 
 [Field Research](https://docs.google.com/spreadsheets/d/e/2PACX-1vQk4n_p-dDpBNQyZfMPLsxMbBy68w8JepV7hKdT1T1hXS8TYM7-BmTeC3WGZXm3Q1PVZYlGXybRl99b/pubhtml?gid=118910739)
