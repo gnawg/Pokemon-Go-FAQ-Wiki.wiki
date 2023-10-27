@@ -24,22 +24,25 @@ Collected info is currently being published on google spreadsheets:
 [Rocket Lineups](https://docs.google.com/spreadsheets/d/e/2PACX-1vQk4n_p-dDpBNQyZfMPLsxMbBy68w8JepV7hKdT1T1hXS8TYM7-BmTeC3WGZXm3Q1PVZYlGXybRl99b/pubhtml?gid=2100429758)
 
 ### Events
-https://leekduck.com/events/
+https://leekduck.com/events/  
 
 ### Research
-https://leekduck.com/research/
+https://leekduck.com/research/  
 
 ### Raids
-https://www.pokebattler.com/raids
-https://www.reddit.com/user/Teban54/
+https://www.pokebattler.com/raids  
+https://www.reddit.com/user/Teban54/  
 
 ### PVP
-https://pvpoke.com/
-https://db.pokemongohub.net/
-JRESeawolf: https://twitter.com/JRESeawolf
+https://pvpoke.com/  
+https://db.pokemongohub.net/  
+https://twitter.com/JRESeawolf  
 
-### Management
-https://leidwesen.github.io/SearchPhrases/
+### Misc
+https://leidwesen.github.io/SearchPhrases/ - magic keywords for sorting your pokemon, friends, pokedex, etc.   
+https://www.serebii.net/pokemongo/ - The sidebar navigation is infamously microscopic, but it's a pretty tidy source of historical information, among other things
+https://pokemongo.fandom.com/wiki/
+
 
 ## Events
 https://pokemongolive.com/news
