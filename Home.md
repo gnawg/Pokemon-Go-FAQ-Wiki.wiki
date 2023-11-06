@@ -46,6 +46,7 @@ https://pokemondb.net/go
 
 
 ## Events
+### General Info
 https://pokemongolive.com/news
 When in doubt, refer back to the official news announcements
 
@@ -55,16 +56,32 @@ Leekduck is a good reference for event times and details
 https://gocalendar.info/
 You can add events to your calendar provider of choice, unless you're using Google Calendar which will experience timezone quirks. For the moment, there is an alternative here: https://github.com/othyn/go-calendar/issues/5
 
+### Seasons
+Per https://pokemongolive.com/seasons/
+> What are Seasons?  
+> In Pokémon GO, Seasons are periods of time that feature new events, Pokémon debuts, and surprises that all follow a certain theme. 
+
+Serebii catalogs historical season information here: https://serebii.net/pokemongo/seasons.shtml
+
+### Rocket Takeover
+Rocket Takeover events last a few days and occur once a season. Giovanni, the rocket leaders and some rocket grunts will permanently change their lineups and catchable shadow pokemon when the takeover starts.
+
+Leaders at stops may not have their new lineup on the first day -- they are generated at 6 AM local time and remain for the day. If the takeover event starts at 10 AM on the first day, 
+
+### 
+
 ## Research
 ### Research Stack
-You can save pokemon encounter rewards by simply quitting the encounter. The encounter appears as a "CLAIM REWARD" above the other field researches, and does not take up one of your three slots. While you'll only see one reward, it goes on the "research stack" which can hold up to 100 encounters. Your oldest encounter appears first, i.e. FIFO, so it's technically a "research queue". Stacking encounters past 100 will delete the oldest. 
+You can save pokemon encounter rewards by simply quitting the encounter. The encounter appears as a "CLAIM REWARD" button above the other field researches, and does not take up one of your three slots. While you'll only see one reward, it goes on the "research stack" which can hold up to 100 encounters. Your oldest encounter appears first, i.e. FIFO, so it's technically a "research queue". Stacking encounters past 100 will delete the oldest (topmost).
 
-There is no way to know how large your stack is; you'll know you're at your cap when your oldest encounter disappears. A tip: if you get in the habit of throwing a berry on your top encounter, so you can keep track of when it disappears.
+There is no indicator for how large your stack is; unless you're counting, you'll know you're at your cap when your oldest encounter disappears.
 
-While this system has been pretty robust so far, this is not an official feature and there's no guarantees your stack will be preserved. If you have a valuable or rare encounter, it's probably safer to just catch it on the spot.
+While this system has been pretty robust so far, this is not an official feature and there are no guarantees your stack will be there tomorrow. If you have a valuable or rare field research encounter, it's probably safer to just catch it on the spot.
 
 This can be useful for saving encounters for an advantageous event bonus, or just to have on-demand encounters handy for clearing field researches without relying on wild spawns.
 
 ## Pokemon
 ### Search Phrases
 https://leidwesen.github.io/SearchPhrases/
+https://www.reddit.com/r/TheSilphRoad/comments/r8pfij/new_tool_for_advanced_searches/
+https://mongo.lebeg134.hu/
