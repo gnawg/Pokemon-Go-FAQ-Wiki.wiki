@@ -8,20 +8,20 @@ Todo:
 All the info here will probably get moved into pages -- I just gotta figure out how I want to lump and split them.
 
 ## Resources
+This wiki will not catalog game mechanics in detail -- there are already projects that have put in work toward that goal. For general questions about how game mechanics are supposed to work, start with these three general references.
+- https://pokemongo.fandom.com/wiki/
+- https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_GO
+- https://www.serebii.net/pokemongo/
+
 The Silph Road's webpage went down in 2023, but members are still active -- the subreddit is their defacto homepage: https://www.reddit.com/r/TheSilphRoad/
 
 Collected info is currently being published on google spreadsheets:  
 [Eggs](https://docs.google.com/spreadsheets/d/e/2PACX-1vQk4n_p-dDpBNQyZfMPLsxMbBy68w8JepV7hKdT1T1hXS8TYM7-BmTeC3WGZXm3Q1PVZYlGXybRl99b/pubhtml?gid=1668671433)
-
-[Field Research](https://docs.google.com/spreadsheets/d/e/2PACX-1vQk4n_p-dDpBNQyZfMPLsxMbBy68w8JepV7hKdT1T1hXS8TYM7-BmTeC3WGZXm3Q1PVZYlGXybRl99b/pubhtml?gid=118910739)
-
-[Raids](https://docs.google.com/spreadsheets/d/e/2PACX-1vQk4n_p-dDpBNQyZfMPLsxMbBy68w8JepV7hKdT1T1hXS8TYM7-BmTeC3WGZXm3Q1PVZYlGXybRl99b/pubhtml?gid=1244874466)
-
-[Shinies](https://docs.google.com/spreadsheets/d/e/2PACX-1vQk4n_p-dDpBNQyZfMPLsxMbBy68w8JepV7hKdT1T1hXS8TYM7-BmTeC3WGZXm3Q1PVZYlGXybRl99b/pubhtml?gid=1658671802)
-
-[GBL Encounters](https://docs.google.com/spreadsheets/d/e/2PACX-1vQk4n_p-dDpBNQyZfMPLsxMbBy68w8JepV7hKdT1T1hXS8TYM7-BmTeC3WGZXm3Q1PVZYlGXybRl99b/pubhtml?gid=91979897)
-
-[Rocket Lineups](https://docs.google.com/spreadsheets/d/e/2PACX-1vQk4n_p-dDpBNQyZfMPLsxMbBy68w8JepV7hKdT1T1hXS8TYM7-BmTeC3WGZXm3Q1PVZYlGXybRl99b/pubhtml?gid=2100429758)
+ | [Field Research](https://docs.google.com/spreadsheets/d/e/2PACX-1vQk4n_p-dDpBNQyZfMPLsxMbBy68w8JepV7hKdT1T1hXS8TYM7-BmTeC3WGZXm3Q1PVZYlGXybRl99b/pubhtml?gid=118910739)
+ | [Raids](https://docs.google.com/spreadsheets/d/e/2PACX-1vQk4n_p-dDpBNQyZfMPLsxMbBy68w8JepV7hKdT1T1hXS8TYM7-BmTeC3WGZXm3Q1PVZYlGXybRl99b/pubhtml?gid=1244874466)
+ | [Shinies](https://docs.google.com/spreadsheets/d/e/2PACX-1vQk4n_p-dDpBNQyZfMPLsxMbBy68w8JepV7hKdT1T1hXS8TYM7-BmTeC3WGZXm3Q1PVZYlGXybRl99b/pubhtml?gid=1658671802)
+ | [GBL Encounters](https://docs.google.com/spreadsheets/d/e/2PACX-1vQk4n_p-dDpBNQyZfMPLsxMbBy68w8JepV7hKdT1T1hXS8TYM7-BmTeC3WGZXm3Q1PVZYlGXybRl99b/pubhtml?gid=91979897)
+ | [Rocket Lineups](https://docs.google.com/spreadsheets/d/e/2PACX-1vQk4n_p-dDpBNQyZfMPLsxMbBy68w8JepV7hKdT1T1hXS8TYM7-BmTeC3WGZXm3Q1PVZYlGXybRl99b/pubhtml?gid=2100429758)
 
 ### Events
 https://leekduck.com/events/  
@@ -40,8 +40,6 @@ https://twitter.com/JRESeawolf
 
 ### Misc
 https://leidwesen.github.io/SearchPhrases/ - magic keywords for sorting your pokemon, friends, pokedex, etc.  
-https://www.serebii.net/pokemongo/ - The sidebar navigation is infamously microscopic, but it's a pretty tidy source of historical information, among other things  
-https://pokemongo.fandom.com/wiki/  
 https://pokemondb.net/go  
 
 
