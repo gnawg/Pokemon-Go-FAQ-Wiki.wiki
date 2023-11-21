@@ -1,8 +1,16 @@
 Welcome to the Pokemon Go FAQ Wiki!
 
-Todo:
-- Explain why this wiki exists
-- Describe what should and should not go in this wiki
+# About this wiki
+There is a lot of information about the game which is common knowledge to veteran or players that are engaged with the online community, but obscure to newer players.
+
+Even the time-tested strategy of "Just Google It" isn't very effective. The top results for any particular search are often dominated by content farm articles which are outdated or misleading, and the best resources typically never appear. Even the fandom wiki is often an SEO underdog
+
+This means that the only way a new player can learn is either by lurking and searching the subreddit (uncommon) or being informed manually by knowledgeable players (tedious). Thus, the aim of this wiki is to aggregate common strategic advice.
+
+# About the Terms of Service
+- This wiki may cover real and common player behavior that violate Niantic and Pokemon Go's rules and TOS (e.g. Multi-accounting)
+- This wiki may reference and direct readers to resources which gather information via methods that violate Niantic's TOS (e.g. scanners)
+- This wiki should not provide instructions or direct readers to resources that help or provide instructions on violating TOS
 
 # scratchpad
 All the info here will probably get moved into pages -- I just gotta figure out how I want to lump and split them.
