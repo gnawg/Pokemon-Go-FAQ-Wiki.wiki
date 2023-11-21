@@ -7,10 +7,12 @@ For general info about how raids work, try checking these references:
 # Raid Counters
 _aka: "What should I power up?" "How do I beat this boss" "Is this pokemon good for raids?"_
 ## Quick references
-- https://www.pokebattler.com/raids | Pokebattler suggests counters for each raid based on simulated raids. 
+- https://www.pokebattler.com/raids
+  - Pokebattler suggests counters for each raid based on simulated raids. 
   - By default, it will only show the best possible moveset for each species and form. You can switch the mode from "Grouped" to "Single" to see individual. This is useful for seeing how important a legacy move is
 - https://gamepress.gg/pokemongo/comprehensive-dps-spreadsheet\
-- Teban54 Analyses: https://docs.google.com/spreadsheets/d/1tomlZD9_sgiNrzxSFjSXmgB3b9xtWrrQLavgGUHjv0k/
+- [Teban54 Analyses](https://docs.google.com/spreadsheets/d/1tomlZD9_sgiNrzxSFjSXmgB3b9xtWrrQLavgGUHjv0k/)
+  - Teban54 analyzes raid attackers by type, since the super-effective type damage bonuses are typically large enough to dictate what attackers are the strongest for any raid boss.
 
 ## Basic assumptions
 Two common metrics that are used as proxies for raid performance are DPS (Damage per Second) and TDO (Total Damage Output -- how much damage it can deal before it faints).
