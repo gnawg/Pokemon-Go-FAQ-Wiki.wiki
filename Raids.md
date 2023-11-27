@@ -7,6 +7,10 @@ For general info about how raids work, try checking these references:
 # Raid Schedules
 _"When is this going to be in raids?" "How long will the current bosses be in raids?"_
 
+Tier 5+ and Mega raids are often the most interesting to players, so these are usually scheduled in advance. Lower tier raid bosses are typically not announced unless a special event involves them.
+
+Shadow raids are relatively new at time of writing, and while a Tier 5 Shadow raid boss may be scheduled for the weekends of a particular month, there's no guarantee on how long they will remain in raids.
+
 Raid schedules are usually officially available via [news posts](https://pokemongolive.com/news?hl=en) and the [season page](https://pokemongolive.com/seasons), although these can be inconvenient/awkward to use.
 
 Raid schedules alongside other event info are collated on the [Leek Duck](https://leekduck.com/events/) resource. Raid schedule infographics are also fairly common -- they can sometimes be found on [r/TheSilphRoad](https://www.reddit.com/r/TheSilphRoad/), or wherever the infographic creators choose to circulate them. Leaked unannounced info may also be available, although take it with a grain of salt.
