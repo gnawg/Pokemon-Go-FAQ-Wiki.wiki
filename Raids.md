@@ -7,11 +7,9 @@ For general info about how raids work, try checking these references:
 # Raid Schedules
 _"When is this going to be in raids?" "How long will the current bosses be in raids?"_
 
-Raid schedules are usually officially available via [news posts](https://pokemongolive.com/news?hl=en) and the [season page](https://pokemongolive.com/seasons), although this can be inconvenient/awkward to use.
+Raid schedules are usually officially available via [news posts](https://pokemongolive.com/news?hl=en) and the [season page](https://pokemongolive.com/seasons), although these can be inconvenient/awkward to use.
 
-Raid schedules alongside other event info are collated on the [Leek Duck](https://leekduck.com/events/) resource. Infographics are also often circulated on [r/TheSilphRoad](https://www.reddit.com/r/TheSilphRoad/). Leaked unannounced info may also be available, although take it with a grain of salt.
-
-
+Raid schedules alongside other event info are collated on the [Leek Duck](https://leekduck.com/events/) resource. Raid schedule infographics are also fairly common -- they can sometimes be found on [r/TheSilphRoad](https://www.reddit.com/r/TheSilphRoad/), or wherever the infographic creators choose to circulate them. Leaked unannounced info may also be available, although take it with a grain of salt.
 
 # Raid Counters
 _"What should I power up?" "How do I beat this boss" "Is this pokemon good for raids?"_
