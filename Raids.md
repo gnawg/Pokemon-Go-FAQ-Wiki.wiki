@@ -52,7 +52,7 @@ Briefly: it matters relatively little in terms of raid performance, but it may m
 For a more detailed explanation, [consider Machamp](https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_by_base_stats_(GO)): a usable, but not top-tier Fighting-type attacker. Machamp has an attack base stat of 207. With a perfect attack IV, that becomes 222 -- a 7.2% increase from  a nundo to a hundo. This is a pretty small number, which decreases with higher base attack stats -- that is, stronger attackers are often less affected by IV differences.
 
 ### Shadow Pokemon as Raid Attackers
-#### I have a shadow pokemon -- is a 0% shadow really better than a perfect IV non-shadow?
+#### Is a 0% shadow really better than a perfect IV non-shadow?
 See general info about Shadow Pokemon:
 - https://bulbapedia.bulbagarden.net/wiki/Shadow_Pok%C3%A9mon_(GO)
 - https://serebii.net/pokemongo/shadowpokemon.shtml
