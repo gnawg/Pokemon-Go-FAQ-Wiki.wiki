@@ -1,7 +1,7 @@
 Welcome to the Pokemon Go FAQ Wiki!
 
 # About this wiki
-There is a lot of information about the game which is common knowledge to veteran or players that are engaged with the online community, but obscure to newer players.
+There is a lot of information about the game which is common knowledge to veteran players that are engaged with the online community, but otherwise obscure.
 
 Even the time-tested strategy of "Just Google It" isn't very effective. The top results for any particular search are often dominated by content farm articles which are outdated or misleading, and the best resources typically never appear. Even the fandom wiki is often an SEO underdog
 
