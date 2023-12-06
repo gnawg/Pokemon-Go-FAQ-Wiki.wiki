@@ -26,16 +26,15 @@ _"What should I power up?" "How do I beat this boss" "Is this pokemon good for r
   - Teban54 analyzes raid attackers by type, since the super-effective type damage bonuses are typically large enough to dictate what attackers are the strongest for any raid boss.
 
 ## Basic assumptions
-DPS: Damage per second. Usually calculated over an ideal attack cycle (i.e. reaching the charged attack without wasted charge). A metric for raid performance.
-TDO: Total Damage Output. The amount of damage a raid attacker will deal to a target before it faints. A metric for raid performance.
+* DPS: Damage per second. Usually calculated over an ideal attack cycle (i.e. reaching the charged attack without wasted charge). A metric for raid performance.
+* TDO: Total Damage Output. The amount of damage a raid attacker will deal to a target before it faints. A metric for raid performance.
+* ER: Effective Rating. Formally, (DPS^3*TDO)^(1/4). A compromise metric which results in a ranking reasonably close to more detailed simulation results.
 
 Raids are against a timer, so dealing damage quickly is the main goal. A faster clear time means more balls/mega energy, and the ability to even win more challenging raid battles. This means attack is the most important stat; Bulk (hp & defense) matters only to survive long enough to use a charged attack.
 
 Some players may be interested in preserving potions and revives, especially if they live in more remote regions where pokestops are sparse. A bulkier team of attackers may experience fewer faints/relobbies, assuming they still have enough DPS to complete the raid.
 
 A Pokemon with amazing DPS might still have low practical performance if it faints before it can use a charged attack. The time to revive a party and rejoin the battle can also matter. Similarly, a Pokemon with great TDO can be tanks that survive a long time, but deal less damage than a party of more fragile alternatives.
-
-A common compromise metric is DPS^3*TDO, which serves as a quick calculation that results in a ranking reasonably close to more detailed simulation results.
 
 ## Is my pokemon good for raids?
 You can check one of the references at the top of this section to see if it's a good candidate for a particular raid boss, or for its types.
