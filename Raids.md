@@ -48,7 +48,7 @@ See general info about IVs:
 
 Briefly: it matters relatively little in terms of raid performance, but it may make you personally happy to use high IV Pokemon in your raids.
 
-For a more detailed explanation, [consider Machamp](https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_by_base_stats_(GO)): a usable, but not top-tier Fighting-type attacker. Machamp has an attack base stat of 207. With a perfect attack IV, that becomes 222 -- a 7.2% increase from  a nundo to a hundo. This is a pretty small number, which decreases with higher base attack stats -- that is, stronger attackers are often less affected by IV differences.
+For a more detailed explanation, [consider Machamp](https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_by_base_stats_(GO)): a usable, but not top-tier Fighting-type attacker. Machamp has an attack base stat of 207. With a perfect attack IV, that becomes 222 -- a 7.2% increase from  a nundo to a hundo. This is a pretty small number for a worst-case scenario, which decreases with higher base attack stats -- that is, stronger attackers are affected even less by IV differences. For most attacker species, an attack IV of 10+ is pretty accessible
 
 ### Shadows as Raid Attackers: _Is a 0% shadow really better than a perfect IV non-shadow?_
 
