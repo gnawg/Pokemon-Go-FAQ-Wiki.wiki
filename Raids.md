@@ -41,7 +41,8 @@ You can check one of the references at the top of this section to see if it's a 
 
 In general: species/form, level, and moveset are the most important aspects to consider for a raid attacker.
 
-### I have a hundo / 4*. Is this good for raids? Are IVs important?
+### Raid Attacker IVs
+#### Is this hundo good for raids? Are IVs important?
 See general info about IVs:
 - https://bulbapedia.bulbagarden.net/wiki/Stat_(GO)
 - https://pokemongo.fandom.com/wiki/Combat_Power#Individual_Values
@@ -50,12 +51,14 @@ Briefly: it matters relatively little in terms of raid performance, but it may m
 
 For a more detailed explanation, [consider Machamp](https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_by_base_stats_(GO)): a usable, but not top-tier Fighting-type attacker. Machamp has an attack base stat of 207. With a perfect attack IV, that becomes 222 -- a 7.2% increase from  a nundo to a hundo. This is a pretty small number, which decreases with higher base attack stats -- that is, stronger attackers are often less affected by IV differences.
 
-### I have a shadow pokemon -- is a 0% shadow really better than a perfect IV non-shadow?
+### Shadow Pokemon as Raid Attackers
+#### I have a shadow pokemon -- is a 0% shadow really better than a perfect IV non-shadow?
 See general info about Shadow Pokemon:
 - https://bulbapedia.bulbagarden.net/wiki/Shadow_Pok%C3%A9mon_(GO)
 - https://serebii.net/pokemongo/shadowpokemon.shtml
 
 Shadow pokemon deal and receive +20% damage. Since raids are mostly about dealing damage quickly, this means the shadow form of a good raid attacker will usually do better, although some of the more fragile glass cannons can become too fragile, and perform more poorly.
 
-### What's a dual-role/double-duty attacker? I saw someone talk about switching fast moves -- what's that about?
+### Dual Move Raid Attackers
+#### What's a dual-role/double-duty attacker? I saw someone talk about switching fast moves -- what's that about?
 Some pokemon are strong as two types for raid teams. At time of writing, (Shadow) Mamoswine, for example, is a strong ice and ground-type attacker. You could teach it Avalanche and High Horsepower as it's two charged moves, and use Fast TMs to switch between ice and ground fast moves when you need to. Since Fast TMs are used less, this is a very accessible strategy for most players.
